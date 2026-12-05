@@ -1,0 +1,420 @@
+{
+  "method": "Gaussian Mixture",
+  "fit_seconds": 6.24,
+  "n_train": 15000,
+  "notes": "k=20, covariance=full (BIC-selected), PCA 20 dims on 15,000 rows; score = -log likelihood, threshold at 50th percentile.",
+  "n_components": 20,
+  "covariance_type": "full",
+  "threshold_percentile": 50.0,
+  "threshold": -46.14955,
+  "bic_aic_sweep": [
+    {
+      "covariance": "full",
+      "k": 2,
+      "bic": 626615.0,
+      "aic": 623104.1,
+      "converged": true,
+      "iterations": 17,
+      "seconds": 0.5
+    },
+    {
+      "covariance": "full",
+      "k": 3,
+      "bic": 187577.8,
+      "aic": 182307.7,
+      "converged": true,
+      "iterations": 24,
+      "seconds": 0.8
+    },
+    {
+      "covariance": "full",
+      "k": 5,
+      "bic": -141692.0,
+      "aic": -150480.6,
+      "converged": true,
+      "iterations": 24,
+      "seconds": 1.2
+    },
+    {
+      "covariance": "full",
+      "k": 8,
+      "bic": -515008.5,
+      "aic": -529074.9,
+      "converged": true,
+      "iterations": 21,
+      "seconds": 1.8
+    },
+    {
+      "covariance": "full",
+      "k": 10,
+      "bic": -632514.4,
+      "aic": -650099.3,
+      "converged": true,
+      "iterations": 31,
+      "seconds": 2.9
+    },
+    {
+      "covariance": "full",
+      "k": 15,
+      "bic": -846419.9,
+      "aic": -872801.0,
+      "converged": true,
+      "iterations": 26,
+      "seconds": 5.4
+    },
+    {
+      "covariance": "full",
+      "k": 20,
+      "bic": -1134804.7,
+      "aic": -1169982.1,
+      "converged": true,
+      "iterations": 21,
+      "seconds": 4.0
+    },
+    {
+      "covariance": "tied",
+      "k": 2,
+      "bic": 1008587.5,
+      "aic": 1006676.0,
+      "converged": true,
+      "iterations": 3,
+      "seconds": 0.1
+    },
+    {
+      "covariance": "tied",
+      "k": 3,
+      "bic": 967486.2,
+      "aic": 965414.7,
+      "converged": true,
+      "iterations": 4,
+      "seconds": 0.2
+    },
+    {
+      "covariance": "tied",
+      "k": 5,
+      "bic": 879266.2,
+      "aic": 876874.8,
+      "converged": true,
+      "iterations": 4,
+      "seconds": 0.2
+    },
+    {
+      "covariance": "tied",
+      "k": 8,
+      "bic": 822326.6,
+      "aic": 819455.4,
+      "converged": true,
+      "iterations": 4,
+      "seconds": 0.3
+    },
+    {
+      "covariance": "tied",
+      "k": 10,
+      "bic": 745352.0,
+      "aic": 742161.0,
+      "converged": true,
+      "iterations": 5,
+      "seconds": 0.5
+    },
+    {
+      "covariance": "tied",
+      "k": 15,
+      "bic": 555630.5,
+      "aic": 551639.8,
+      "converged": true,
+      "iterations": 5,
+      "seconds": 0.6
+    },
+    {
+      "covariance": "tied",
+      "k": 20,
+      "bic": 413163.9,
+      "aic": 408373.5,
+      "converged": true,
+      "iterations": 5,
+      "seconds": 0.9
+    },
+    {
+      "covariance": "diag",
+      "k": 2,
+      "bic": 730757.3,
+      "aic": 730140.4,
+      "converged": true,
+      "iterations": 15,
+      "seconds": 0.2
+    },
+    {
+      "covariance": "diag",
+      "k": 3,
+      "bic": 629095.9,
+      "aic": 628166.7,
+      "converged": true,
+      "iterations": 11,
+      "seconds": 0.3
+    },
+    {
+      "covariance": "diag",
+      "k": 5,
+      "bic": 390690.0,
+      "aic": 389136.4,
+      "converged": true,
+      "iterations": 25,
+      "seconds": 0.4
+    },
+    {
+      "covariance": "diag",
+      "k": 8,
+      "bic": 234366.9,
+      "aic": 231876.6,
+      "converged": true,
+      "iterations": 34,
+      "seconds": 0.6
+    },
+    {
+      "covariance": "diag",
+      "k": 10,
+      "bic": 214823.7,
+      "aic": 211708.8,
+      "converged": true,
+      "iterations": 21,
+      "seconds": 0.6
+    },
+    {
+      "covariance": "diag",
+      "k": 15,
+      "bic": 101691.4,
+      "aic": 97015.3,
+      "converged": true,
+      "iterations": 34,
+      "seconds": 0.8
+    },
+    {
+      "covariance": "diag",
+      "k": 20,
+      "bic": -65941.3,
+      "aic": -72178.6,
+      "converged": true,
+      "iterations": 27,
+      "seconds": 1.2
+    },
+    {
+      "covariance": "spherical",
+      "k": 2,
+      "bic": 802781.1,
+      "aic": 802453.6,
+      "converged": true,
+      "iterations": 12,
+      "seconds": 0.1
+    },
+    {
+      "covariance": "spherical",
+      "k": 3,
+      "bic": 634214.5,
+      "aic": 633719.4,
+      "converged": true,
+      "iterations": 15,
+      "seconds": 0.2
+    },
+    {
+      "covariance": "spherical",
+      "k": 5,
+      "bic": 581290.9,
+      "aic": 580460.7,
+      "converged": true,
+      "iterations": 12,
+      "seconds": 0.3
+    },
+    {
+      "covariance": "spherical",
+      "k": 8,
+      "bic": 460417.1,
+      "aic": 459084.4,
+      "converged": true,
+      "iterations": 21,
+      "seconds": 0.4
+    },
+    {
+      "covariance": "spherical",
+      "k": 10,
+      "bic": 399742.5,
+      "aic": 398074.6,
+      "converged": true,
+      "iterations": 15,
+      "seconds": 0.4
+    },
+    {
+      "covariance": "spherical",
+      "k": 15,
+      "bic": 334928.7,
+      "aic": 332423.1,
+      "converged": true,
+      "iterations": 10,
+      "seconds": 0.4
+    },
+    {
+      "covariance": "spherical",
+      "k": 20,
+      "bic": 201959.5,
+      "aic": 198616.2,
+      "converged": true,
+      "iterations": 24,
+      "seconds": 1.1
+    }
+  ],
+  "threshold_sweep": [
+    {
+      "percentile": 50.0,
+      "flagged_%": 50.0,
+      "precision": 0.5921,
+      "recall": 0.6355,
+      "f1": 0.6131,
+      "roc_auc": 0.7022
+    },
+    {
+      "percentile": 70.0,
+      "flagged_%": 30.0,
+      "precision": 0.6096,
+      "recall": 0.3925,
+      "f1": 0.4775,
+      "roc_auc": 0.7022
+    },
+    {
+      "percentile": 80.0,
+      "flagged_%": 20.0,
+      "precision": 0.5397,
+      "recall": 0.2317,
+      "f1": 0.3242,
+      "roc_auc": 0.7022
+    },
+    {
+      "percentile": 90.0,
+      "flagged_%": 10.0,
+      "precision": 0.6,
+      "recall": 0.1288,
+      "f1": 0.2121,
+      "roc_auc": 0.7022
+    },
+    {
+      "percentile": 95.0,
+      "flagged_%": 5.0,
+      "precision": 0.5613,
+      "recall": 0.0602,
+      "f1": 0.1088,
+      "roc_auc": 0.7022
+    },
+    {
+      "percentile": 99.0,
+      "flagged_%": 1.0,
+      "precision": 0.6067,
+      "recall": 0.013,
+      "f1": 0.0255,
+      "roc_auc": 0.7022
+    },
+    {
+      "percentile": 99.9,
+      "flagged_%": 0.1,
+      "precision": 0.4667,
+      "recall": 0.001,
+      "f1": 0.002,
+      "roc_auc": 0.7022
+    }
+  ],
+  "detection_train": [
+    {
+      "category": "DoS",
+      "support": 5445,
+      "detected": 3489,
+      "recall": 0.6407713498622589
+    },
+    {
+      "category": "Probe",
+      "support": 1399,
+      "detected": 846,
+      "recall": 0.6047176554681916
+    },
+    {
+      "category": "R2L",
+      "support": 138,
+      "detected": 100,
+      "recall": 0.7246376811594203
+    },
+    {
+      "category": "U2R",
+      "support": 6,
+      "detected": 6,
+      "recall": 1.0
+    },
+    {
+      "category": "normal",
+      "support": 8012,
+      "detected": 3059,
+      "recall": 0.38180229655516723
+    }
+  ],
+  "detection_test": [
+    {
+      "category": "DoS",
+      "support": 7167,
+      "detected": 5681,
+      "recall": 0.7926608064741175
+    },
+    {
+      "category": "Probe",
+      "support": 2421,
+      "detected": 2176,
+      "recall": 0.8988021478727798
+    },
+    {
+      "category": "R2L",
+      "support": 3178,
+      "detected": 2879,
+      "recall": 0.9059156702328508
+    },
+    {
+      "category": "U2R",
+      "support": 67,
+      "detected": 67,
+      "recall": 1.0
+    },
+    {
+      "category": "normal",
+      "support": 9711,
+      "detected": 3171,
+      "recall": 0.3265369168983627
+    }
+  ],
+  "results": [
+    {
+      "model": "Gaussian Mixture",
+      "precision": 0.5921333333333333,
+      "recall": 0.6355180309101317,
+      "f1": 0.6130590833793484,
+      "accuracy": 0.6262666666666666,
+      "true_positives": 4441,
+      "false_positives": 3059,
+      "false_negatives": 2547,
+      "true_negatives": 4953,
+      "predicted_attacks": 7500,
+      "actual_attacks": 6988,
+      "roc_auc": 0.7021564283511768,
+      "fit_seconds": 6.24,
+      "split": "train_sample"
+    },
+    {
+      "model": "Gaussian Mixture",
+      "precision": 0.7730785744954917,
+      "recall": 0.8418140730928076,
+      "f1": 0.8059835117693139,
+      "accuracy": 0.7692955997161107,
+      "true_positives": 10803,
+      "false_positives": 3171,
+      "false_negatives": 2030,
+      "true_negatives": 6540,
+      "predicted_attacks": 13974,
+      "actual_attacks": 12833,
+      "roc_auc": 0.8876162729950827,
+      "predict_seconds": 0.074,
+      "split": "test"
+    }
+  ]
+}

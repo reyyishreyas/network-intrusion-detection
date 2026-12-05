@@ -1,0 +1,203 @@
+{
+  "method": "Local Outlier Factor",
+  "fit_seconds": 0.15,
+  "n_train": 15000,
+  "notes": "novelty=True, n_neighbors=20, PCA 20 dims on 15,000 rows; threshold at 50th percentile of the train score.",
+  "n_neighbors": 20,
+  "threshold_percentile": 50.0,
+  "threshold": -0.46068,
+  "n_neighbors_sweep": [
+    {
+      "n_neighbors": 5,
+      "f1_at_true_rate": 0.444,
+      "roc_auc": 0.4627,
+      "seconds": 0.23
+    },
+    {
+      "n_neighbors": 10,
+      "f1_at_true_rate": 0.4574,
+      "roc_auc": 0.4773,
+      "seconds": 0.13
+    },
+    {
+      "n_neighbors": 20,
+      "f1_at_true_rate": 0.4752,
+      "roc_auc": 0.4926,
+      "seconds": 0.25
+    },
+    {
+      "n_neighbors": 30,
+      "f1_at_true_rate": 0.4747,
+      "roc_auc": 0.4869,
+      "seconds": 0.29
+    },
+    {
+      "n_neighbors": 50,
+      "f1_at_true_rate": 0.4539,
+      "roc_auc": 0.4814,
+      "seconds": 0.4
+    },
+    {
+      "n_neighbors": 100,
+      "f1_at_true_rate": 0.4295,
+      "roc_auc": 0.4626,
+      "seconds": 0.33
+    }
+  ],
+  "threshold_sweep": [
+    {
+      "percentile": 50.0,
+      "flagged_%": 50.0,
+      "precision": 0.4768,
+      "recall": 0.5117,
+      "f1": 0.4936,
+      "roc_auc": 0.4917
+    },
+    {
+      "percentile": 70.0,
+      "flagged_%": 30.0,
+      "precision": 0.462,
+      "recall": 0.2975,
+      "f1": 0.3619,
+      "roc_auc": 0.4917
+    },
+    {
+      "percentile": 80.0,
+      "flagged_%": 20.0,
+      "precision": 0.4533,
+      "recall": 0.1946,
+      "f1": 0.2723,
+      "roc_auc": 0.4917
+    },
+    {
+      "percentile": 90.0,
+      "flagged_%": 10.0,
+      "precision": 0.4253,
+      "recall": 0.0913,
+      "f1": 0.1503,
+      "roc_auc": 0.4917
+    },
+    {
+      "percentile": 95.0,
+      "flagged_%": 5.0,
+      "precision": 0.392,
+      "recall": 0.0421,
+      "f1": 0.076,
+      "roc_auc": 0.4917
+    },
+    {
+      "percentile": 99.0,
+      "flagged_%": 1.0,
+      "precision": 0.3467,
+      "recall": 0.0074,
+      "f1": 0.0146,
+      "roc_auc": 0.4917
+    },
+    {
+      "percentile": 99.9,
+      "flagged_%": 0.1,
+      "precision": 0.0667,
+      "recall": 0.0001,
+      "f1": 0.0003,
+      "roc_auc": 0.4917
+    }
+  ],
+  "detection_train": [
+    {
+      "category": "DoS",
+      "support": 5445,
+      "detected": 522,
+      "recall": 0.09586776859504133
+    },
+    {
+      "category": "Probe",
+      "support": 1399,
+      "detected": 184,
+      "recall": 0.13152251608291637
+    },
+    {
+      "category": "R2L",
+      "support": 138,
+      "detected": 45,
+      "recall": 0.32608695652173914
+    },
+    {
+      "category": "U2R",
+      "support": 6,
+      "detected": 3,
+      "recall": 0.5
+    },
+    {
+      "category": "normal",
+      "support": 8012,
+      "detected": 999,
+      "recall": 0.1246879680479281
+    }
+  ],
+  "detection_test": [
+    {
+      "category": "DoS",
+      "support": 7167,
+      "detected": 4576,
+      "recall": 0.6384819310729734
+    },
+    {
+      "category": "Probe",
+      "support": 2421,
+      "detected": 2143,
+      "recall": 0.8851714167699298
+    },
+    {
+      "category": "R2L",
+      "support": 3178,
+      "detected": 2927,
+      "recall": 0.921019509125236
+    },
+    {
+      "category": "U2R",
+      "support": 67,
+      "detected": 66,
+      "recall": 0.9850746268656716
+    },
+    {
+      "category": "normal",
+      "support": 9711,
+      "detected": 5129,
+      "recall": 0.528163937802492
+    }
+  ],
+  "results": [
+    {
+      "model": "Local Outlier Factor",
+      "precision": 0.43011979463776384,
+      "recall": 0.10789925586720092,
+      "f1": 0.1725203066010754,
+      "accuracy": 0.5178,
+      "true_positives": 754,
+      "false_positives": 999,
+      "false_negatives": 6234,
+      "true_negatives": 7013,
+      "predicted_attacks": 1753,
+      "actual_attacks": 6988,
+      "roc_auc": 0.491713202948868,
+      "fit_seconds": 0.15,
+      "split": "train_sample"
+    },
+    {
+      "model": "Local Outlier Factor",
+      "precision": 0.6544033420928509,
+      "recall": 0.7567988778929323,
+      "f1": 0.7018862470188625,
+      "accuracy": 0.6340489709013485,
+      "true_positives": 9712,
+      "false_positives": 5129,
+      "false_negatives": 3121,
+      "true_negatives": 4582,
+      "predicted_attacks": 14841,
+      "actual_attacks": 12833,
+      "roc_auc": 0.663144667375101,
+      "predict_seconds": 0.176,
+      "split": "test"
+    }
+  ]
+}

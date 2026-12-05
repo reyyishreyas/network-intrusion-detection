@@ -1,0 +1,249 @@
+{
+  "method": "One-Class SVM",
+  "fit_seconds": 0.02,
+  "n_train": 15000,
+  "notes": "RBF kernel, nu=0.005, gamma=scale; fitted on benign rows only (8,012); PCA 20 dims on a 15,000-row sample.",
+  "nu": 0.005,
+  "gamma": "scale",
+  "variant": "fit-on-benign",
+  "sweep": [
+    {
+      "variant": "all",
+      "nu": 0.005,
+      "flagged_%": 0.5,
+      "precision": 0.5309,
+      "recall": 0.0062,
+      "f1": 0.0122,
+      "roc_auc": 0.5129,
+      "seconds": 0.1
+    },
+    {
+      "variant": "all",
+      "nu": 0.01,
+      "flagged_%": 1.0,
+      "precision": 0.5203,
+      "recall": 0.011,
+      "f1": 0.0216,
+      "roc_auc": 0.5244,
+      "seconds": 0.1
+    },
+    {
+      "variant": "all",
+      "nu": 0.02,
+      "flagged_%": 2.0,
+      "precision": 0.6279,
+      "recall": 0.027,
+      "f1": 0.0519,
+      "roc_auc": 0.5932,
+      "seconds": 0.2
+    },
+    {
+      "variant": "all",
+      "nu": 0.05,
+      "flagged_%": 5.0,
+      "precision": 0.6658,
+      "recall": 0.0716,
+      "f1": 0.1292,
+      "roc_auc": 0.6869,
+      "seconds": 0.4
+    },
+    {
+      "variant": "all",
+      "nu": 0.1,
+      "flagged_%": 10.0,
+      "precision": 0.6964,
+      "recall": 0.1497,
+      "f1": 0.2464,
+      "roc_auc": 0.6892,
+      "seconds": 0.9
+    },
+    {
+      "variant": "all",
+      "nu": 0.2,
+      "flagged_%": 20.0,
+      "precision": 0.6804,
+      "recall": 0.2922,
+      "f1": 0.4088,
+      "roc_auc": 0.7488,
+      "seconds": 2.1
+    },
+    {
+      "variant": "all",
+      "nu": 0.4,
+      "flagged_%": 40.0,
+      "precision": 0.6118,
+      "recall": 0.5252,
+      "f1": 0.5652,
+      "roc_auc": 0.6632,
+      "seconds": 3.8
+    },
+    {
+      "variant": "benign",
+      "nu": 0.005,
+      "flagged_%": 43.4,
+      "precision": 0.9925,
+      "recall": 0.9246,
+      "f1": 0.9573,
+      "roc_auc": 0.959,
+      "seconds": 0.0
+    },
+    {
+      "variant": "benign",
+      "nu": 0.01,
+      "flagged_%": 43.7,
+      "precision": 0.9876,
+      "recall": 0.9262,
+      "f1": 0.9559,
+      "roc_auc": 0.9583,
+      "seconds": 0.0
+    },
+    {
+      "variant": "benign",
+      "nu": 0.02,
+      "flagged_%": 44.3,
+      "precision": 0.9761,
+      "recall": 0.9282,
+      "f1": 0.9515,
+      "roc_auc": 0.9578,
+      "seconds": 0.1
+    },
+    {
+      "variant": "benign",
+      "nu": 0.05,
+      "flagged_%": 46.4,
+      "precision": 0.9427,
+      "recall": 0.9395,
+      "f1": 0.9411,
+      "roc_auc": 0.9582,
+      "seconds": 0.1
+    },
+    {
+      "variant": "benign",
+      "nu": 0.1,
+      "flagged_%": 49.9,
+      "precision": 0.8925,
+      "recall": 0.9556,
+      "f1": 0.923,
+      "roc_auc": 0.9578,
+      "seconds": 0.2
+    },
+    {
+      "variant": "benign",
+      "nu": 0.2,
+      "flagged_%": 55.6,
+      "precision": 0.8081,
+      "recall": 0.9651,
+      "f1": 0.8797,
+      "roc_auc": 0.9424,
+      "seconds": 0.4
+    },
+    {
+      "variant": "benign",
+      "nu": 0.4,
+      "flagged_%": 67.1,
+      "precision": 0.6817,
+      "recall": 0.9817,
+      "f1": 0.8046,
+      "roc_auc": 0.9455,
+      "seconds": 0.8
+    }
+  ],
+  "detection_train": [
+    {
+      "category": "DoS",
+      "support": 5445,
+      "detected": 5312,
+      "recall": 0.9755739210284665
+    },
+    {
+      "category": "Probe",
+      "support": 1399,
+      "detected": 1128,
+      "recall": 0.806290207290922
+    },
+    {
+      "category": "R2L",
+      "support": 138,
+      "detected": 19,
+      "recall": 0.13768115942028986
+    },
+    {
+      "category": "U2R",
+      "support": 6,
+      "detected": 2,
+      "recall": 0.3333333333333333
+    },
+    {
+      "category": "normal",
+      "support": 8012,
+      "detected": 49,
+      "recall": 0.006115826260609086
+    }
+  ],
+  "detection_test": [
+    {
+      "category": "DoS",
+      "support": 7167,
+      "detected": 6158,
+      "recall": 0.8592158504255616
+    },
+    {
+      "category": "Probe",
+      "support": 2421,
+      "detected": 1733,
+      "recall": 0.7158199091284593
+    },
+    {
+      "category": "R2L",
+      "support": 3178,
+      "detected": 856,
+      "recall": 0.26935179358086847
+    },
+    {
+      "category": "U2R",
+      "support": 67,
+      "detected": 38,
+      "recall": 0.5671641791044776
+    },
+    {
+      "category": "normal",
+      "support": 9711,
+      "detected": 531,
+      "recall": 0.05468025949953661
+    }
+  ],
+  "results": [
+    {
+      "model": "One-Class SVM",
+      "precision": 0.9924731182795699,
+      "recall": 0.9245850028620493,
+      "f1": 0.9573270114090976,
+      "accuracy": 0.9616,
+      "true_positives": 6461,
+      "false_positives": 49,
+      "false_negatives": 527,
+      "true_negatives": 7963,
+      "predicted_attacks": 6510,
+      "actual_attacks": 6988,
+      "roc_auc": 0.9589535094896293,
+      "fit_seconds": 0.02,
+      "split": "train_sample"
+    },
+    {
+      "model": "One-Class SVM",
+      "precision": 0.9430012881064834,
+      "recall": 0.6845632354087119,
+      "f1": 0.7932638042349541,
+      "accuracy": 0.7968860894251242,
+      "true_positives": 8785,
+      "false_positives": 531,
+      "false_negatives": 4048,
+      "true_negatives": 9180,
+      "predicted_attacks": 9316,
+      "actual_attacks": 12833,
+      "roc_auc": 0.7959973010384271,
+      "predict_seconds": 0.167,
+      "split": "test"
+    }
+  ]
+}

@@ -1,0 +1,165 @@
+{
+  "method": "PCA reconstruction error",
+  "fit_seconds": 0.03,
+  "n_train": 125973,
+  "notes": "PCA fit on benign rows only, n_components=89 (95% variance); anomaly score = mean squared reconstruction error; threshold at 90th percentile of train.",
+  "n_components_95": 89,
+  "n_components_90": 82,
+  "n_components_99": 100,
+  "explained_variance_pc1_pc2": 0.1301,
+  "threshold_percentile": 90.0,
+  "threshold": 1.00281,
+  "threshold_sweep": [
+    {
+      "threshold_pct": 90.0,
+      "threshold": 1.00281,
+      "flagged_%": 10.0,
+      "precision": 1.0,
+      "recall": 0.2149,
+      "f1": 0.3537,
+      "roc_auc": 0.9704
+    },
+    {
+      "threshold_pct": 95.0,
+      "threshold": 1.33523,
+      "flagged_%": 5.0,
+      "precision": 1.0,
+      "recall": 0.1074,
+      "f1": 0.194,
+      "roc_auc": 0.9704
+    },
+    {
+      "threshold_pct": 97.0,
+      "threshold": 1.68353,
+      "flagged_%": 3.0,
+      "precision": 1.0,
+      "recall": 0.0645,
+      "f1": 0.1211,
+      "roc_auc": 0.9704
+    },
+    {
+      "threshold_pct": 99.0,
+      "threshold": 2.0562,
+      "flagged_%": 1.0,
+      "precision": 1.0,
+      "recall": 0.0215,
+      "f1": 0.0421,
+      "roc_auc": 0.9704
+    },
+    {
+      "threshold_pct": 99.5,
+      "threshold": 2.97854,
+      "flagged_%": 0.5,
+      "precision": 1.0,
+      "recall": 0.0107,
+      "f1": 0.0213,
+      "roc_auc": 0.9704
+    },
+    {
+      "threshold_pct": 99.9,
+      "threshold": 11.66601,
+      "flagged_%": 0.1,
+      "precision": 1.0,
+      "recall": 0.0021,
+      "f1": 0.0043,
+      "roc_auc": 0.9704
+    }
+  ],
+  "detection_train": [
+    {
+      "category": "DoS",
+      "support": 45927,
+      "detected": 11736,
+      "recall": 0.25553595923966294
+    },
+    {
+      "category": "Probe",
+      "support": 11656,
+      "detected": 514,
+      "recall": 0.044097460535346605
+    },
+    {
+      "category": "R2L",
+      "support": 995,
+      "detected": 2,
+      "recall": 0.0020100502512562816
+    },
+    {
+      "category": "U2R",
+      "support": 52,
+      "detected": 0,
+      "recall": 0.0
+    },
+    {
+      "category": "normal",
+      "support": 67343,
+      "detected": 0,
+      "recall": 0.0
+    }
+  ],
+  "detection_test": [
+    {
+      "category": "DoS",
+      "support": 7167,
+      "detected": 793,
+      "recall": 0.11064601646435049
+    },
+    {
+      "category": "Probe",
+      "support": 2421,
+      "detected": 169,
+      "recall": 0.0698058653448988
+    },
+    {
+      "category": "R2L",
+      "support": 3178,
+      "detected": 1,
+      "recall": 0.00031466331025802394
+    },
+    {
+      "category": "U2R",
+      "support": 67,
+      "detected": 0,
+      "recall": 0.0
+    },
+    {
+      "category": "normal",
+      "support": 9711,
+      "detected": 3,
+      "recall": 0.00030892801977139327
+    }
+  ],
+  "results": [
+    {
+      "model": "PCA recon. error (p90)",
+      "precision": 1.0,
+      "recall": 0.20897151628858945,
+      "f1": 0.3457013063965464,
+      "accuracy": 0.631841743865749,
+      "true_positives": 12252,
+      "false_positives": 0,
+      "false_negatives": 46378,
+      "true_negatives": 67343,
+      "predicted_attacks": 12252,
+      "actual_attacks": 58630,
+      "roc_auc": 0.9703983466801446,
+      "fit_seconds": 0.03,
+      "split": "train"
+    },
+    {
+      "model": "PCA recon. error (p90)",
+      "precision": 0.9968944099378882,
+      "recall": 0.07504091015351048,
+      "f1": 0.13957533154576418,
+      "accuracy": 0.4733410220014194,
+      "true_positives": 963,
+      "false_positives": 3,
+      "false_negatives": 11870,
+      "true_negatives": 9708,
+      "predicted_attacks": 966,
+      "actual_attacks": 12833,
+      "roc_auc": 0.9323497547926471,
+      "split": "test"
+    }
+  ]
+}

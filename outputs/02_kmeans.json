@@ -1,0 +1,156 @@
+{
+  "method": "K-Means",
+  "fit_seconds": 1.05,
+  "n_train": 125973,
+  "notes": "Standardised 121 features; k=2 (k=5 also tested); clusters post-hoc named via Hungarian assignment.",
+  "best_k": 2,
+  "inertia_curve": {
+    "2": 14686159.2,
+    "3": 13738057.1,
+    "4": 13059366.9,
+    "5": 13120614.6,
+    "6": 12450842.9,
+    "7": 12412002.7,
+    "8": 11958376.4,
+    "9": 11854152.5,
+    "10": 11828004.1
+  },
+  "silhouette_curve": {
+    "2": 0.0707,
+    "3": 0.1161,
+    "4": 0.2573,
+    "5": 0.2528,
+    "6": 0.205,
+    "7": 0.2372,
+    "8": 0.2171,
+    "9": 0.2237,
+    "10": 0.2009
+  },
+  "detection_train": [
+    {
+      "category": "DoS",
+      "support": 45927,
+      "detected": 41251,
+      "recall": 0.8981862520957171
+    },
+    {
+      "category": "Probe",
+      "support": 11656,
+      "detected": 5705,
+      "recall": 0.4894474948524365
+    },
+    {
+      "category": "R2L",
+      "support": 995,
+      "detected": 55,
+      "recall": 0.05527638190954774
+    },
+    {
+      "category": "U2R",
+      "support": 52,
+      "detected": 1,
+      "recall": 0.019230769230769232
+    },
+    {
+      "category": "normal",
+      "support": 67343,
+      "detected": 425,
+      "recall": 0.006310975157031911
+    }
+  ],
+  "detection_test": [
+    {
+      "category": "DoS",
+      "support": 7167,
+      "detected": 5101,
+      "recall": 0.7117343379377703
+    },
+    {
+      "category": "Probe",
+      "support": 2421,
+      "detected": 1713,
+      "recall": 0.7075588599752168
+    },
+    {
+      "category": "R2L",
+      "support": 3178,
+      "detected": 134,
+      "recall": 0.04216488357457521
+    },
+    {
+      "category": "U2R",
+      "support": 67,
+      "detected": 0,
+      "recall": 0.0
+    },
+    {
+      "category": "normal",
+      "support": 9711,
+      "detected": 88,
+      "recall": 0.00906188857996087
+    }
+  ],
+  "results": [
+    {
+      "model": "KMeans (k=2)",
+      "precision": 0.9910407487825958,
+      "recall": 0.8018420603786457,
+      "f1": 0.8864585592125732,
+      "accuracy": 0.9044001492383289,
+      "true_positives": 47012,
+      "false_positives": 425,
+      "false_negatives": 11618,
+      "true_negatives": 66918,
+      "predicted_attacks": 47437,
+      "actual_attacks": 58630,
+      "roc_auc": 0.9108886613851006,
+      "split": "train"
+    },
+    {
+      "model": "KMeans (k=2)",
+      "precision": 0.9874928936895964,
+      "recall": 0.5414166601729915,
+      "f1": 0.699380945191001,
+      "accuracy": 0.7350514549325763,
+      "true_positives": 6948,
+      "false_positives": 88,
+      "false_negatives": 5885,
+      "true_negatives": 9623,
+      "predicted_attacks": 7036,
+      "actual_attacks": 12833,
+      "roc_auc": 0.9272316715326501,
+      "predict_seconds": 0.04272783300257288,
+      "split": "test"
+    },
+    {
+      "model": "KMeans (k=5)",
+      "precision": 0.9403029052978962,
+      "recall": 0.816442094490875,
+      "f1": 0.874006043619964,
+      "accuracy": 0.8904447778492217,
+      "true_positives": 47868,
+      "false_positives": 3039,
+      "false_negatives": 10762,
+      "true_negatives": 64304,
+      "predicted_attacks": 50907,
+      "actual_attacks": 58630,
+      "roc_auc": 0.9106368097172182,
+      "split": "train"
+    },
+    {
+      "model": "KMeans (k=5)",
+      "precision": 0.9835281615302869,
+      "recall": 0.5769500506506663,
+      "f1": 0.7272727272727273,
+      "accuracy": 0.7536816891412349,
+      "true_positives": 7404,
+      "false_positives": 124,
+      "false_negatives": 5429,
+      "true_negatives": 9587,
+      "predicted_attacks": 7528,
+      "actual_attacks": 12833,
+      "roc_auc": 0.9279988118881448,
+      "split": "test"
+    }
+  ]
+}

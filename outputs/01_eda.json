@@ -1,0 +1,29 @@
+{
+  "method": "eda",
+  "notes": {
+    "train_rows": 125973,
+    "test_rows": 22544,
+    "n_features": 121,
+    "n_core_features": 18,
+    "train_attack_rate": 0.4654171925730117,
+    "test_attack_rate": 0.5692423704755145,
+    "category_counts_train": {
+      "DoS": 45927,
+      "Probe": 11656,
+      "R2L": 995,
+      "U2R": 52,
+      "normal": 67343
+    },
+    "category_counts_test": {
+      "DoS": 7167,
+      "Probe": 2421,
+      "R2L": 3178,
+      "U2R": 67,
+      "normal": 9711
+    },
+    "constant_columns": [
+      "num_outbound_cmds"
+    ]
+  },
+  "results": []
+}
