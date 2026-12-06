@@ -95,8 +95,14 @@ cd network-intrusion-detection
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 
-python scripts/download_data.py     # fetch NSL-KDD into data/ (~22 MB)
 jupyter notebook notebooks/
+```
+
+The NSL-KDD raw files are already in `data/`, so the notebooks run straight
+away. If you ever need to re-fetch them:
+
+```bash
+python scripts/download_data.py     # skips files already present
 ```
 
 To re-run everything and regenerate the cached metrics:
@@ -118,7 +124,10 @@ done
 network-intrusion-detection/
 ├── README.md
 ├── requirements.txt
-├── data/                       # gitignored - use scripts/download_data.py
+├── data/                       # NSL-KDD raw files (committed, ~22 MB)
+│   ├── KDDTrain+.txt           # 125,973 rows
+│   ├── KDDTest+.txt            #  22,544 rows
+│   └── KDDTrain+_20Percent.txt #  25,192 rows
 ├── notebooks/
 │   ├── 01_EDA_and_Preprocessing.ipynb        # executed, with outputs
 │   ├── 02_KMeans_Clustering.ipynb
@@ -142,8 +151,8 @@ label and difficulty level. A cleaned re-issue of KDD'99 that removes
 redundant and duplicate records.
 
 - Official page: <https://www.unb.ca/cic/datasets/nsl.html>
-- The raw files are mirrored from
-  [`jmnwong/NSL-KDD-Dataset`](https://github.com/jmnwong/NSL-KDD-Dataset)
+- The three raw `.txt` files are **committed in [`data/`](data/)**, mirrored
+  from [`jmnwong/NSL-KDD-Dataset`](https://github.com/jmnwong/NSL-KDD-Dataset)
   because the official download sits behind an interactive page.
 
 Attack families used throughout:

@@ -1,5 +1,5 @@
-# Raw dataset (22 MB) -- fetch with `python scripts/download_data.py`
-data/
+# The NSL-KDD raw files live in data/ and ARE committed to this repo.
+# (scripts/download_data.py will restore them if you ever need to re-fetch.)
 
 # Python
 __pycache__/
