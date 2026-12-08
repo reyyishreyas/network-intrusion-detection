@@ -324,8 +324,16 @@ X_train, y_train, cat_train, scaler = prepare(train)
 X_test, y_test, cat_test, _ = prepare(test, scaler=scaler)
 
 print(f"X_train: {X_train.shape}   X_test: {X_test.shape}")
+
+# Derive the numeric/one-hot split instead of hardcoding it.  prepare()
+# prefixes encoded columns with protocol_type_/service_/flag_, and drops the
+# always-zero num_outbound_cmds -- so there are 37 numeric, not 38.
+onehot_cols = [c for c in X_train.columns
+               if c.startswith(("protocol_type_", "service_", "flag_"))]
+n_onehot = len(onehot_cols)
+n_numeric = X_train.shape[1] - n_onehot
 print(f"features = {X_train.shape[1]} "
-      f"(38 numeric + {X_train.shape[1] - 38} one-hot indicators)")
+      f"({n_numeric} numeric + {n_onehot} one-hot indicators)")
 print(f"attack rate: train={y_train.mean():.3f}  test={y_test.mean():.3f}")
 
 X_train_core, _, _, _ = prepare(train, core=True)
@@ -366,6 +374,6 @@ print(f"wrote {path}")
 # | 3 | `U2R` has 52 train / 67 test examples | Per-family recall needed; F1 alone hides failures |
 # | 4 | ICMP is 100% malicious; flags `S0`/`REJ` attack-dominated | Expect clusters to key on protocol & flag |
 # | 5 | Byte counts span many orders of magnitude | Scaling is mandatory for distance-based models |
-# | 6 | One-hot encoding gives 121 features (38 numeric + 83 categorical) | PCA is needed before DBSCAN / LOF / OCSVM |
+# | 6 | One-hot encoding gives 121 features (37 numeric + 84 categorical) | PCA is needed before DBSCAN / LOF / OCSVM |
 #
 # **Next:** [02 — K-Means Clustering](02_KMeans_Clustering.ipynb)
